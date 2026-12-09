@@ -1,20 +1,20 @@
 {
-  "name": "taskiq_aio_pika",
-  "package": "taskiq-aio-pika",
-  "version": "1.0.0",
-  "title": "مكتبة taskiq_aio_pika — مكتبة taskiq_aio_pika للغة APL للغة APL",
-  "description": "مكتبة taskiq_aio_pika للغة APL. كلمات عربية للغة APL تلف حزمة taskiq_aio_pika.",
-  "entry": "taskiq_aio_pika_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "taskiq-aio-pika"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "taskiq_aio_pika"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-taskiq_aio_pika"
+ "name": "taskiq_aio_pika",
+ "package": "taskiq-aio-pika",
+ "version": "1.0.0",
+ "title": "مكتبة taskiq_aio_pika للغة APL",
+ "description": "مكتبة taskiq_aio_pika للغة APL. كلمات عربية للغة APL تلف حزمة taskiq_aio_pika.",
+ "entry": "taskiq_aio_pika_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "taskiq-aio-pika"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "taskiq_aio_pika"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-taskiq_aio_pika"
 }
