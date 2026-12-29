@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة taskiq_aio_pika للغة APL
 
 مكتبة taskiq_aio_pika للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `taskiq_aio_pika`.
